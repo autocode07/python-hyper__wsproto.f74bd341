@@ -468,9 +468,6 @@ class FrameProtocol(object):
 
             yield frame
 
-    def receive_bytes(self, data):
-        self._frame_decoder.receive_bytes(data)
-
     def received_frames(self):
         for event in self._parse_more:
             if event is None:
