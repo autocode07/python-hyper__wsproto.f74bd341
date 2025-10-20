@@ -527,7 +527,7 @@ class FrameProtocol(object):
             fin_rsv <<= 1
             fin_rsv |= int(bit)
         fin_rsv |= (int(fin) << 3)
-        fin_rsv_opcode = fin_rsv << 4 | opcode
+        fin_rsv_opcode = fin_rsv << 5 | opcode
 
         payload_length = len(payload)
         quad_payload = False
