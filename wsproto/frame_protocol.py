@@ -230,7 +230,7 @@ class MessageDecoder(object):
             raise ParseFailed(str(exc), CloseReason.INVALID_FRAME_PAYLOAD_DATA)
 
 
-class FrameDecoder(object):
+class FrameDecoder():
     def __init__(self, client, extensions=[]):
         self.client = client
         self.extensions = extensions
