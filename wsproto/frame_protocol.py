@@ -174,6 +174,7 @@ class Buffer(object):
         self.bytes_used = 0
 
     def rollback(self):
+        """TODO: Implement this function"""
         self.bytes_used = 0
 
     def __len__(self):
